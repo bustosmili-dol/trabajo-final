@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Juego interactivo de rompecabezas para el proyecto final." />
+  <title>Juguemos un poco</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body data-page="juego">
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a class="brand" href="index.html" aria-label="Ir al inicio">
+         <svg width="200" height="90">
+           <rect 
+             x="50" 
+             y="10" 
+             width="70" 
+             height="40" 
+             class="mon2" 
+             fill="#000000" 
+             stroke="#2F3645" 
+             stroke-width="2"
+           ></rect>
+
+           <rect 
+             x="50" 
+             y="10" 
+             width="70" 
+             height="40" 
+             class="mon2" 
+             fill="#000000" 
+             stroke="#828282" 
+             stroke-width="8"
+           ></rect>
+
+           <rect 
+             x="50" 
+             y="10" 
+             width="70" 
+             height="40" 
+             class="mon2" 
+             fill="#000000" 
+             stroke="#2F3645" 
+             stroke-width="2"
+           ></rect>
+
+           <rect 
+             x="75" 
+             y="55" 
+             width="20" 
+             height="10" 
+             class="mon1" 
+             fill="#767a81de" 
+             stroke="#2F3645" 
+             stroke-width="2"
+           ></rect>
+
+           <polygon 
+             points="50 70,120 70,130 80,40 80" 
+             fill="#767a81de" 
+             stroke="#2F3645" 
+             stroke-width="2" 
+             class="mon1"
+           ></polygon>
+
+           <line 
+             x1="55" 
+             y1="19" 
+             x2="100" 
+             y2="19" 
+             stroke="transparent" 
+             stroke-width="3" 
+             class="cod"
+           ></line>
+
+           <line 
+             x1="55" 
+             y1="24" 
+             x2="100" 
+             y2="24" 
+             stroke="transparent" 
+             stroke-width="3" 
+             class="cod"
+            ></line>
+
+           <line 
+             x1="55" 
+             y1="29" 
+             x2="70" 
+             y2="29" 
+             stroke="transparent" 
+             stroke-width="3" 
+             class="cod"
+            ></line>
+
+           <line 
+             x1="55" 
+             y1="33" 
+             x2="115"
+             y2="33" 
+             stroke="transparent" 
+             stroke-width="3" 
+             class="cod"
+            ></line>
+
+           <line
+             x1="58"
+             y1="20"
+             x2="100"
+             y2="20"
+             stroke="green"
+             stroke-width="2.5"
+            ></line>
+
+            <line
+             x1="58"
+             y1="25"
+             x2="100"
+             y2="25"
+             stroke="green"
+             stroke-width="2.5"
+            ></line>
+
+            <line
+             x1="58"
+             y1="30"
+             x2="75"
+             y2="30"
+             stroke="green"
+             stroke-width="2.5"
+            ></line>
+
+            <line
+             x1="58"
+             y1="33.5"
+             x2="111"
+             y2="33.5"
+             stroke="green"
+             stroke-width="2.5"
+            ></line>
+
+            <line
+             x1="58"
+             y1="38"
+             x2="111"
+             y2="38"
+             stroke="green"
+             stroke-width="2.5"
+            ></line>
+        </svg>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="historia.html">Historia</a>
+        <a href="juego.html" class="active">Juguemos</a>
+        <button id="themeToggle" class="theme-btn">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+<main>
+  <section class="hero hero-game">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <h1>Juguemos un poco</h1>
+    </div>
+  </section>
+
+  <section class="puzzle-section section-light">
+    <div class="container">
+      <h2 class="section-title">Armemos el rompecabezas y veamos qué imagen es...</h2>
+
+      <p class="puzzle-intro">
+        Arrastrá cada pieza hasta el espacio correcto. Cuando completes el rompecabezas, aparecerá el mensaje final.
+      </p>
+
+      <div class="puzzle-layout" id="puzzleLayout">
+        <div class="pieces pieces-left">
+          <img
+            src="assets/images/Rompe1.png"
+            alt="Pieza 1"
+            class="puzzle-piece"
+            draggable="true"
+            data-piece="1"
+          />
+        </div>
+
+        <div class="dropzones">
+          <div class="drop-zone" data-slot="1">Arrastre y suelte la imagen aquí</div>
+          <div class="drop-zone" data-slot="2">Arrastre y suelte la imagen aquí</div>
+          <div class="drop-zone" data-slot="3">Arrastre y suelte la imagen aquí</div>
+        </div>
+
+        <div class="pieces pieces-right">
+          <img
+            src="assets/images/rompe2.png"
+            alt="Pieza 2"
+            class="puzzle-piece"
+            draggable="true"
+            data-piece="2"
+          />
+        </div>
+
+        <div class="pieces pieces-bottom">
+          <img
+            src="assets/images/Rompe3.png"
+            alt="Pieza 3"
+            class="puzzle-piece"
+            draggable="true"
+            data-piece="3"
+          />
+        </div>
+      </div>
+
+      <div class="puzzle-success hidden" id="puzzleSuccess">
+        <img src="assets/images/puzzle-completo.png" alt="Imagen completa" class="final-img" />
+        <h3>Felicitaciones!!<br />Puzzle correctamente resuelto</h3>
+      </div> 
+
+      <div class="puzzle-reset-wrap">
+        <button id="resetPuzzleBtn" class="reset-btn" type="button">REINICIAR</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <img src="assets/images/logo.png" alt="Logo del sitio" />
+        <p><strong>Programación</strong><br />e<br /><strong>Historia</strong></p>
+      </div>
+
+      <p class="footer-copy">
+        Sitio con fines educativos - Creado por M. Victoria Lopez
+      </p>
+    </div>
+  </footer>
+
+ <script src="script.js"></script>
+</body>
+</html>

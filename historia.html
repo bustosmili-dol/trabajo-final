@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Historia de la programación: proyecto final en HTML, CSS y JavaScript." />
+  <title>Historia de la programación</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="historia">
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a class="brand" href="index.html" aria-label="Ir al inicio">
+          <svg width="200" height="90">
+           <rect 
+             x="50" 
+             y="10" 
+             width="70" 
+             height="40" 
+             class="mon2" 
+             fill="#000000" 
+             stroke="#2F3645" 
+             stroke-width="2"
+           ></rect>
+
+           <rect 
+             x="50" 
+             y="10" 
+             width="70" 
+             height="40" 
+             class="mon2" 
+             fill="#000000" 
+             stroke="#828282" 
+             stroke-width="8"
+           ></rect>
+
+           <rect 
+             x="50" 
+             y="10" 
+             width="70" 
+             height="40" 
+             class="mon2" 
+             fill="#000000" 
+             stroke="#2F3645" 
+             stroke-width="2"
+           ></rect>
+
+           <rect 
+             x="75" 
+             y="55" 
+             width="20" 
+             height="10" 
+             class="mon1" 
+             fill="#767a81de" 
+             stroke="#2F3645" 
+             stroke-width="2"
+           ></rect>
+
+           <polygon 
+             points="50 70,120 70,130 80,40 80" 
+             fill="#767a81de" 
+             stroke="#2F3645" 
+             stroke-width="2" 
+             class="mon1"
+           ></polygon>
+
+           <line 
+             x1="55" 
+             y1="19" 
+             x2="100" 
+             y2="19" 
+             stroke="transparent" 
+             stroke-width="3" 
+             class="cod"
+           ></line>
+
+           <line 
+             x1="55" 
+             y1="24" 
+             x2="100" 
+             y2="24" 
+             stroke="transparent" 
+             stroke-width="3" 
+             class="cod"
+            ></line>
+
+           <line 
+             x1="55" 
+             y1="29" 
+             x2="70" 
+             y2="29" 
+             stroke="transparent" 
+             stroke-width="3" 
+             class="cod"
+            ></line>
+
+           <line 
+             x1="55" 
+             y1="33" 
+             x2="115"
+             y2="33" 
+             stroke="transparent" 
+             stroke-width="3" 
+             class="cod"
+            ></line>
+
+           <line
+             x1="58"
+             y1="20"
+             x2="100"
+             y2="20"
+             stroke="green"
+             stroke-width="2.5"
+            ></line>
+
+            <line
+             x1="58"
+             y1="25"
+             x2="100"
+             y2="25"
+             stroke="green"
+             stroke-width="2.5"
+            ></line>
+
+            <line
+             x1="58"
+             y1="30"
+             x2="75"
+             y2="30"
+             stroke="green"
+             stroke-width="2.5"
+            ></line>
+
+            <line
+             x1="58"
+             y1="33.5"
+             x2="111"
+             y2="33.5"
+             stroke="green"
+             stroke-width="2.5"
+            ></line>
+
+            <line
+             x1="58"
+             y1="38"
+             x2="111"
+             y2="38"
+             stroke="green"
+             stroke-width="2.5"
+            ></line>
+          </svg>
+       </a>
+
+        <nav class="main-nav" aria-label="Navegación principal">
+         <a href="historia.html" class="active">Historia</a>
+         <a href="juego.html">Juguemos</a>
+         <button id="themeToggle" class="theme-btn">🌙</button>
+        </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero-history">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <h1>Historia de la programación</h1>
+      </div>
+    </section>
+
+    <section class="timeline-section section-light">
+      <div class="container timeline-grid">
+        <div class="timeline-image reveal-left">
+          <img src="assets/images/1-800x534.jpg" alt="Imagen histórica vinculada a los primeros avances de la computación" />
+        </div>
+        <article class="timeline-text reveal-right">
+          <h2>El principio de la historia de la programación</h2>
+          <p>
+            El primer lenguaje de programación suele vincularse con el algoritmo creado por Ada Lovelace para la máquina analítica de Charles Babbage. Su propuesta abrió un camino enorme: pensar a las máquinas no solo como calculadoras, sino como sistemas capaces de ejecutar instrucciones.
+          </p>
+          <p>
+            Décadas más tarde, los avances teóricos de figuras como Alan Turing y Alonzo Church ayudaron a formalizar el pensamiento computacional, sentando las bases de la informática moderna.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="timeline-section section-light reverse">
+      <div class="container timeline-grid">
+        <article class="timeline-text reveal-left">
+          <h2>Lenguaje de ensamblaje</h2>
+          <p>
+            Los primeros ordenadores modernos, desarrollados durante los años 40, tenían enormes limitaciones en velocidad y memoria. Programarlos era una tarea exigente, por lo que muchas instrucciones debían escribirse de forma manual en lenguaje ensamblador.
+          </p>
+          <p>
+            Al tratarse de un lenguaje de bajo nivel, trabajar con él implicaba gran precisión y esfuerzo técnico. Esa dificultad impulsó la aparición de lenguajes de más alto nivel, pensados para simplificar el desarrollo de software.
+          </p>
+        </article>
+        <div class="timeline-image reveal-right">
+          <img src="assets/images/nerdpol-ken-den.webp" alt="Programadores trabajando con equipos antiguos" />
+        </div>
+      </div>
+    </section>
+
+    <section class="timeline-section section-light">
+      <div class="container timeline-grid">
+        <div class="timeline-image reveal-left">
+          <img src="assets/images/img-historia.jpg" alt="Computadora histórica asociada a los primeros lenguajes de programación" />
+        </div>
+        <article class="timeline-text reveal-right">
+          <h2>Los primeros lenguajes de programación</h2>
+          <p>
+            FORTRAN, creado por John Backus en 1957, es uno de los lenguajes más antiguos que continúa en uso. Fue clave para la computación científica, las matemáticas y la estadística.
+          </p>
+          <p>
+            Luego llegaron COBOL, orientado a procesos empresariales, y BASIC, pensado para hacer más accesible la programación. Más adelante, Dennis Ritchie desarrolló C en los laboratorios Bell, y posteriormente Bjarne Stroustrup impulsó la evolución hacia C++.
+          </p>
+          <p>
+            Cada uno de estos lenguajes ayudó a construir el ecosistema que hoy conocemos, permitiendo que la programación evolucionara hasta las herramientas actuales.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="video-section section-light">
+      <div class="container">
+        <h2 class="section-title">Hablemos un poquito más...</h2>
+
+        <div class="video-shell">
+          <video id="historyVideo" class="history-video" preload="metadata" poster="assets/images/img-video.jpg">
+            <source src="assets/videos/historia-Comp.mp4" type="video/mp4" />
+            Tu navegador no puede reproducir este video.
+          </video>
+
+          <div class="video-controls">
+            <div class="video-actions">
+              <button class="control-btn" id="playBtn" type="button" aria-label="Reproducir video">▶</button>
+              <button class="control-btn" id="pauseBtn" type="button" aria-label="Pausar video">❚❚</button>
+            </div>
+
+            <div class="video-status">
+              <span id="videoLabel">Historia de la computación</span>
+              <span id="videoDuration">Duración video 00:00</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <img src="assets/images/logo.png" alt="Logo del sitio" />
+        <p><strong>Programación</strong><br />e<br /><strong>Historia</strong></p>
+      </div>
+      <p class="footer-copy">Sitio con fines educativos - Creado por M. Victoria Lopez</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
