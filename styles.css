@@ -502,9 +502,9 @@ a {
 /* PUZZLE */
 
 .puzzle-section {
-  padding: 80px 0 80px;
+  padding: 120px 0 120px;
   background: #efefef;
-  min-height: 100vh;
+  min-height: 90vh;
 }
 
 .puzzle-intro {
@@ -519,7 +519,7 @@ a {
   position: relative;
   max-width: 1200px;
   margin: 40px auto 0;
-  min-height: 700px;
+  min-height: 600px;
 }
 
 .dropzones {
@@ -530,8 +530,8 @@ a {
 }
 
 .drop-zone {
-  width: 240px;
-  height: 380px;
+  width: 210px;
+  height: 360px;
   background: #9a9a9a;
   border: 1px dashed var(--blue);
   display: flex;
@@ -556,14 +556,14 @@ a {
 }
 
 .pieces-left {
-  left: -250px;
-  top: -15px;
+  left: -40px;
+  top: -16px;
   transform: rotate(12deg);
 }
 
 .pieces-right {
-  right: -250px;
-  top: -15px;
+  right: -40px;
+  top: -16px;
   transform: rotate(-12deg);
 }
 
@@ -571,12 +571,12 @@ a {
   left: 450px;
   transform: translateX(-50%);
   transform: rotate(90deg);
-  top: 440px;
+  top: 350px;
 }
 
 .puzzle-piece {
-  width: 240px;
-  height: 380px;
+  width: 210px;
+  height: 360px;
   cursor: grab;
   user-select: none;
   display: block;
