@@ -946,24 +946,97 @@ body.dark-mode .drop-zone {
 
 @media (max-width: 640px) {
   .container {
-    width: min(100% - 1.25rem, 1180px);
+    width: min(100% - 1rem, 1180px);
+  }
+
+  .site-header .container {
+    padding: 0 16px;
   }
 
   .nav-wrapper {
-    min-height: 82px;
+    min-height: auto;
+    padding: 12px 0;
+    flex-direction: column;
+    gap: 10px;
   }
 
   .brand img,
   .footer-brand img {
-    width: 72px;
+    width: 68px;
+  }
+
+  .main-nav {
+    margin-top: 8px;
+    gap: 14px;
+    flex-wrap: wrap;
+    justify-content: center;
   }
 
   .main-nav a {
-    font-size: 0.92rem;
+    font-size: 0.9rem;
+  }
+
+  .theme-toggle {
+    margin-top: 10px;
+  }
+
+  .hero {
+    min-height: 46vh;
+    padding-top: 160px;
+  }
+
+  .hero-home {
+    min-height: 70vh;
+  }
+
+  .hero-content {
+    padding: 0 15px;
+  }
+
+  .hero-content h1,
+  .hero-home .hero-content h1,
+  .hero-game .hero-content h1 {
+    font-size: clamp(1.7rem, 7vw, 2.4rem);
+    line-height: 1.1;
+    letter-spacing: 1px;
+  }
+
+  .hero-content p,
+  .hero-home .hero-content p {
+    font-size: 0.95rem;
+    max-width: 100%;
+  }
+
+  .section-title {
+    font-size: clamp(1.8rem, 7vw, 2.4rem);
+    margin-bottom: 1.5rem;
+  }
+
+  .cards-grid {
+    gap: 1.5rem;
+    margin: 2rem auto;
   }
 
   .feature-card {
-    padding: 1rem;
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .feature-card img {
+    height: 200px;
+  }
+
+  .feature-card p {
+    font-size: 0.95rem;
+    margin: 1rem;
+  }
+
+  .timeline-text h2 {
+    font-size: clamp(1.7rem, 6vw, 2.3rem);
+  }
+
+  .timeline-text p {
+    font-size: 0.95rem;
   }
 
   .video-controls {
@@ -980,15 +1053,66 @@ body.dark-mode .drop-zone {
     text-align: center;
   }
 
-  .section-title {
-    margin-bottom: 2rem;
+  .puzzle-section {
+    padding: 40px 0;
+  }
+
+  .puzzle-layout {
+    min-height: auto;
+    padding-bottom: 0;
+    margin-top: 20px;
+  }
+
+  .dropzones {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-top: 25px;
+  }
+
+  .drop-zone,
+  .puzzle-piece {
+    width: 190px;
+    height: 300px;
+  }
+
+  .pieces-left,
+  .pieces-right,
+  .pieces-bottom {
+    position: static;
+    transform: none;
+    display: flex;
+    justify-content: center;
+    margin-top: 16px;
+  }
+
+  .puzzle-success {
+    min-height: 320px;
+    padding: 20px 10px;
   }
 
   .puzzle-success h3 {
-    font-size: 2.4rem;
+    font-size: 2rem;
+  }
+
+  .final-img {
+    max-width: 100%;
+    margin-bottom: 20px;
   }
 
   .reset-btn {
-    width: 200px;
+    width: 180px;
+    margin-top: 30px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+
+  .footer-copy {
+    text-align: center;
+    font-size: 0.95rem;
   }
 }
