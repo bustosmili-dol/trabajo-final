@@ -120,7 +120,7 @@ a {
   letter-spacing: 0.04em;
   font-weight: 600;
   font-size: clamp(1rem, 1.6vw, 1.3rem);
-  text-shadow: 2px 2px 0 var(--shadow-gray), 4px 4px 10px var(--shadow-black);
+  text-shadow: 1px 1px 0 rgba(128,128,128,.6), 2px 2px 8px rgba(0,0,0,.35);
   position: relative;
 }
 
@@ -289,7 +289,7 @@ a {
   overflow: hidden;
   box-shadow: 0 10px 30px rgba(0,0,0,0.1);
   opacity: 0;
-  transition: opacity 0.7s ease, transform 0.7s ease;
+  transition: opacity 1.2s ease, transform 1.2s ease;
 }
 
 .feature-card img {
@@ -976,7 +976,7 @@ body.dark-mode .drop-zone {
     font-size: 0.9rem;
   }
 
-  .theme-toggle {
+  .theme-btn {
     margin-top: 10px;
   }
 

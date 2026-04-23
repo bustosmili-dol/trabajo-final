@@ -171,3 +171,20 @@ themeBtn.addEventListener("click", () => {
     localStorage.setItem("theme", "light");
   }
 });
+
+const tarjetas = document.querySelectorAll(".feature-card");
+
+if (tarjetas.length > 0) {
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("reveal-visible");
+        }
+      });
+    },
+    { threshold: 0.3 }
+  );
+
+  tarjetas.forEach((t) => observer.observe(t));
+}

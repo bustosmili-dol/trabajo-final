@@ -159,17 +159,5 @@
   </footer>
 
   <script src="script.js"></script>
-  <script>
-    // Animación de tarjetas al hacer scroll - una desde izquierda, otra desde derecha
-    const tarjetas = document.querySelectorAll('.feature-card');
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('reveal-visible');
-        }
-      });
-    }, { threshold: 0.3 });
-    tarjetas.forEach(t => observer.observe(t));
-  </script>
 </body>
 </html> 
